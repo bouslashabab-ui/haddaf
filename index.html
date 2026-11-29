@@ -606,6 +606,7 @@ $('btnRetry').onclick=()=>{S.failStreak=0;startLevel(S.level);};
 
 /* ---------- الريندر الرئيسي ---------- */
 function render(){
+ ctx.setTransform(DPR,0,0,DPR,0,0);
  ctx.clearRect(0,0,W,H);
  // زوم سينمائي ناحية الكورة أثناء الطيران + نبضة مع الجول
  let zm=1,zx=W/2,zy=H*0.4;
